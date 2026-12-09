@@ -1,7 +1,10 @@
-# skills
+# Overview
 bookmarks for ai skills
 
-
+## skills
+- [Anthropics skills](https://github.com/anthropics/skills) :  엔트로픽에서 공개한 skill들
+- [google skills](https://github.com/google/skills) :  구글에서 공개한 skill들
+- [openai skills](https://github.com/openai/plugins) : openai에서 공개한 스킬들
 
 ## 소프트웨어 개발
 
