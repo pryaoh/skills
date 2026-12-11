@@ -6,6 +6,8 @@ bookmarks for ai skills
 - [google skills](https://github.com/google/skills) :  구글에서 공개한 skill들
 - [openai skills](https://github.com/openai/plugins) : openai에서 공개한 스킬들
 
+- [skill evaluator](https://github.com/NVIDIA/SkillEvaluator): nvidia에서 공개한 스킬 평가툴
+
 ## 소프트웨어 개발
 
 - [Superpower]((https://github.com/obra/superpowers))  :  시니어 개발자처럼 체계적인 개발 절차를 밟도록 강제
